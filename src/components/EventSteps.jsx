@@ -38,8 +38,8 @@ function EventSteps(){
                     <div className="event-cards">
                         <button className="event-card">
                             <img className="header-icon" src="/computer.svg" alt=""/>
-                            <h5>Attendee Registration</h5>
-                            <p>Start by creating a general registration workflow</p>
+                            <h5>Attendee Portal</h5>
+                            <p>Manage the portal that attendees will see after they've register for your event.</p>
                         </button>
                     </div>
                 </div>
