@@ -1,0 +1,46 @@
+
+// defaults
+$color-white: #ffffff;
+$color-black: #000000;
+
+// Brand / accent
+$color-primary: #5c00dc;
+$color-button-bg: $color-primary;
+$color-button-text: $color-white;
+
+// Extra brand colors
+$color-brand-berry: #e71356;
+$color-brand-grape: $color-primary;
+$color-grape-3: #ab99ff;
+$color-grape-4: #f2ebfd;
+
+// Backgrounds / structural
+$color-page-surface: $color-white;
+$color-muted-gray: #efefef;
+$color-border: #cbc6de;
+
+// Text
+$color-text-body: #393551;
+$color-heading: #222222;        // G1
+$color-text-secondary: #444444; // G3
+$color-text-muted: #767676;     // G4
+
+$breakpoint-mobile: 320px;
+$breakpoint-tablet: 768px;
+$breakpoint-smalldesktop: 1024px;
+$breakpoint-desktop: 1600px;
+$breakpoint-desktopup: 1601px;
+
+// Typography
+$font-family-base: 'Inter', sans-serif;
+
+$font-size-h1: 32px;
+$font-weight-light: 300;
+$line-height-h1: 39px;
+
+$font-size-body: 16px;
+$font-weight-regular: 400;
+$line-height-body: 24px;
+
+// padding
+$section-padding: 0px clamp(16px, 4vw, 48px);
