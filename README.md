@@ -1,16 +1,54 @@
-# React + Vite
+# RainFocus UI Challenge — Edwin Clay Hymas
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A single-page application built to match the RainFocus Summit Figma design, created as part of the RainFocus interview process.
 
-Currently, two official plugins are available:
+## Tech Stack
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- **React** (via Vite)
+- **SCSS** (compiled with Dart Sass)
+- No CSS frameworks — all layout and styling built from scratch per the challenge requirements
 
-## React Compiler
+## Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Fully responsive layout, supporting viewports down to 320px wide
+- Interactive sidebar navigation with expandable/collapsible sub-menus
+- Off-canvas mobile navigation with animated slide-in panel, toggled via a hamburger menu
+- Componentized structure (header, nav, cards, step sections) built with reusable, data-driven components
 
-## Expanding the ESLint configuration
+## Getting Started
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### Option 1: Run the included build (no setup required)
+
+The `build/` folder contains a pre-compiled, production-ready version of the app.
+
+1. Open the `build/` folder
+2. Open `index.html` directly in a browser
+
+*(Note: due to how the app loads its assets, viewing `index.html` via a local static server — e.g. `npx serve build` — is recommended over opening the file directly, for the most accurate result.)*
+
+### Option 2: Run locally in development mode
+
+**Requirements:** Node.js (v18+) and npm installed
+
+npm install
+npm run dev
+
+Then open the local URL shown in the terminal (typically `http://localhost:5173`).
+
+### Building the project yourself
+
+npm run build
+
+Output will be generated in the `dist/` folder.
+
+## Project Structure
+
+src/
+├── components/     # React components (Sidebar, MobileHeader, EventHeader, etc.)
+├── styles/         # SCSS partials (variables, mixins, base styles)
+├── App.jsx
+└── main.jsx
+
+## Notes
+
+- No mobile design was provided in the source Figma file; the mobile/off-canvas navigation pattern was designed and implemented based on best judgment for the given desktop layout.
